@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "pete": {"type": "http", "url": "https://mcp.petethepigeon.com/mcp"}
+  }
+}

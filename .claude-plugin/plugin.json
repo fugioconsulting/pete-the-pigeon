@@ -1,0 +1,10 @@
+{
+  "name": "pete-the-pigeon",
+  "displayName": "Pete the Pigeon",
+  "version": "1.0.0",
+  "description": "Ohio Statehouse research in Claude: bills, votes, hearings, testimony, lobbying and campaign money, with links to the public record.",
+  "author": {"name": "Fugio Consulting, LLC", "url": "https://petethepigeon.com"},
+  "homepage": "https://petethepigeon.com",
+  "privacyPolicyUrl": "https://petethepigeon.com/privacy",
+  "license": "SEE LICENSE IN LICENSE"
+}
